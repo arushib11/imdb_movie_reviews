@@ -1,2 +1,4 @@
 # imdb_movie_reviews
-Train a model to automatically detect negative reviews. We will use a dataset of IMBD movie reviews. We will be classifying positive and negative movie reviews with a goal to achieve F1 score of at least 0.85
+Train a model to automatically detect negative reviews.
+
+The Film Junky Union, a new edgy community for classic movie enthusiasts, is developing a system for filtering and categorizing movie reviews. The goal is to train a model to automatically detect negative reviews. We'll be using a dataset of IMBD movie reviews with polarity labelling to build a model for classifying positive and negative reviews. The project requirement is to reach an F1 score of at least 0.85.
